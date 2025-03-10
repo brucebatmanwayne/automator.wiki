@@ -1,1 +1,10 @@
-Welcome to the Wiki of automator!
+Automator Documentation
+Automator Documentation
+Automator Documentation
+Automator Documentation
+Automator Documentation
+Automator Documentation
+Automator Documentation
+Automator Documentation
+Automator Documentation
+Automator Documentation
